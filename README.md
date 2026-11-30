@@ -90,8 +90,8 @@ corner of the ㅁ and never touches the ㅠ.
   still, titled
 - `assets/live-house-hero-v1.webp` — the small rooms: a Hongdae
   live house, open-mic night
-- `assets/character-reference-v5.webp` — her character reference,
-  locked
+- `assets/character-reference-prevurt-v1.webp` — her character
+  reference, pre-Vurt, locked
 - `assets/face-plate-v4.webp` — the face plate (dark gray), locked
 - `assets/at-the-piano.webp` — where the songs start
 - `assets/the-songwriter.jpg` — notebook + the book, cafe table
