@@ -90,20 +90,6 @@ that quotes the book that made her a songwriter. Her sign is the
 Hangul syllable 뮤 drawn as a mark: the silver streak crosses the
 corner of the ㅁ and never touches the ㅠ.
 
-## // FILES
-- `assets/splash-live-house-v2.jpg` — the splash: the live-house
-  still, titled
-- `assets/live-house-hero-v1.webp` — the small rooms: a Hongdae
-  live house, open-mic night
-- `assets/character-reference-prevurt-v1.webp` — her character
-  reference, pre-Vurt, locked
-- `assets/character-reference-prevurt-killersmile-v1.webp` —
-  the same reference, killer smile, locked
-- `assets/face-plate-v4.webp` — the face plate (dark gray), locked
-- `assets/at-the-piano.webp` — where the songs start
-- `assets/the-songwriter.jpg` — notebook + the book, cafe table
-- `assets/signature-myu-v7.png` — the 뮤 mark
-
 ## // LICENSE
 Three-layer split, same as the house: the character, story, and
 artwork are **All Rights Reserved**; a share pack is
