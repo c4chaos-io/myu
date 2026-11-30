@@ -92,6 +92,8 @@ corner of the ㅁ and never touches the ㅠ.
   live house, open-mic night
 - `assets/character-reference-prevurt-v1.webp` — her character
   reference, pre-Vurt, locked
+- `assets/character-reference-prevurt-killersmile-v1.webp` —
+  the same reference, killer smile, locked
 - `assets/face-plate-v4.webp` — the face plate (dark gray), locked
 - `assets/at-the-piano.webp` — where the songs start
 - `assets/the-songwriter.jpg` — notebook + the book, cafe table
