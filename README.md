@@ -77,6 +77,11 @@ Two early songs, written at the piano, unreleased:
 - **"Set You Free"** — a love song to a book, disguised as a
   breakup song. Those who know will know.
 
+## // FROM HER NOTEBOOK
+[DIARY.md](DIARY.md) — her diary, in her voice. The book, the
+mirror room, the small stages. Start there if you want to know
+her instead of knowing about her.
+
 ## // THE LOOK
 Two modes, never blended. **Silver Ink** for everyday assets —
 cream paper, ruled lines, ink type, red-pen annotations.
