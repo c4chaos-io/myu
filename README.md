@@ -52,19 +52,63 @@ too.
   spontaneity is the other one
 - **Rock-leaning** — raised her ear on guitar bands as much as
   on K-pop
-- **Favourite artists** — Paramore · Michael Jackson · EJAE ·
-  Dua Lipa. More Paramore than BLACKPINK
+- **Favourite artists** — fourteen of them, across seven
+  decades. The full wall is under // THE INFLUENCES below.
+  More Paramore than BLACKPINK
 - **One honest flaw** — a terrible cook. The notebook is safe;
   the kitchen is not.
 - **The dream stage** — Club Vurt, Hapjeong: a den of
-  underground artists and artisans. The room she wants to
-  earn.
-- **The Tokyo thread** — her best friend lives in Japan. A
-  visit is overdue, and she means to fix that.
+  underground artists and artisans. The room she means to
+  earn — live, with the Centaur Club.
+- **The Tokyo thread** — her best friend lives in Tokyo.
+  The visit changed everything. See // THE NIGHT SHE
+  STOPPED.
 - **Findable, barely** — she has Instagram but rarely performs
   there. Mostly, she lurks on X.
 
 ![MYU — live house, Hongdae](assets/live-house-hero-v1.webp)
+
+## // THE NIGHT SHE STOPPED
+She was in Tokyo visiting her best friend — sightseeing, one
+night at Shibuya Crossing, a few thousand people hurrying
+somewhere else. In the middle of the crossing, a duo was
+playing: the Centaur Club, two producers behind a desk of
+machines, holding the centre of the scramble like it was a
+stage. Everyone else walked past. She stopped.
+
+She didn't come empty-handed. She pitched them a collaboration
+on the spot — her samples, her nerve, and a format nobody had
+asked for: a solo singer with live DJs. No band. No K-pop
+group. Just her voice and their machines. The Club is not
+known for saying yes quickly. That night, it did.
+
+The duo took the vibe of their Tokyo track and built something
+new out of it — not a remix, a mutation. She wrote the lyrics.
+All of them. The track is named after her hook: *"We mutate
+and start again."* The whole thing — composed, arranged,
+sung — came together in one weekend.
+
+Next: the three of them perform it live, in her country, in
+the room she means to earn. Club Vurt, Hapjeong, Seoul.
+
+## // THE INFLUENCES
+Seven decades of music, found the way she finds everything:
+digging in used record bins and secondhand stores, the way
+she found the book. These are the colours she writes with —
+drawn from, and blended into, her K-pop roots.
+
+- **60s** — Janis Joplin. The deep dig. Rawness as a virtue.
+- **70s** — Donna Summer · ABBA. The dance floor, and the
+  architecture under it.
+- **80s** — Michael Jackson · Prince · Billy Joel · Stevie
+  Ray Vaughan. The King, the Symbol, the Piano Man, the fire.
+- **90s** — Mariah Carey · Susan Tedeschi · The Cranberries.
+  The whistle, the soul-blues, the lilt.
+- **2000s** — Paramore · Norah Jones. More Paramore than
+  BLACKPINK — and jazz at bedroom volume for the quiet hours.
+- **2010s** — Dua Lipa. Pop discipline, dance-floor polish.
+- **2020s** — EJAE. The new school, singing from inside the
+  machine age.
 
 ## // THE NOTEBOOK SO FAR
 Two early songs, written at the piano, unreleased:
@@ -76,6 +120,12 @@ Two early songs, written at the piano, unreleased:
   reflection is different.
 - **"Set You Free"** — a love song to a book, disguised as a
   breakup song. Those who know will know.
+
+And one collaboration, written in a single weekend:
+
+- **"Mutate and Start Again"** — with the Centaur Club. Their
+  machines, her words. The hook is hers; the track is named
+  after it.
 
 ## // FROM HER NOTEBOOK
 [DIARY.md](DIARY.md) — her diary, in her voice. The book, the
