@@ -61,33 +61,9 @@ too.
   underground artists and artisans. The room she means to
   earn — live, with the Centaur Club.
 - **The Tokyo thread** — her best friend lives in Tokyo.
-  The visit changed everything. See // THE NIGHT SHE
-  STOPPED.
+  The visit is overdue.
 - **Findable, barely** — she has Instagram but rarely performs
   there. Mostly, she lurks on X.
-
-## // THE NIGHT SHE STOPPED
-She was in Tokyo visiting her best friend — sightseeing, one
-night at Shibuya Crossing, a few thousand people hurrying
-somewhere else. In the middle of the crossing, a duo was
-playing: the Centaur Club, two producers behind a desk of
-machines, holding the centre of the scramble like it was a
-stage. Everyone else walked past. She stopped.
-
-She didn't come empty-handed. She pitched them a collaboration
-on the spot — her samples, her nerve, and a format nobody had
-asked for: a solo singer with live DJs. No band. No K-pop
-group. Just her voice and their machines. The Club is not
-known for saying yes quickly. That night, it did.
-
-The duo took the vibe of their Tokyo track and built something
-new out of it — not a remix, a mutation. She wrote the lyrics.
-All of them. The track is named after her hook: *"We mutate
-and start again."* The whole thing — composed, arranged,
-sung — came together in one weekend.
-
-Next: the three of them perform it live, in her country, in
-the room she means to earn. Club Vurt, Hapjeong, Seoul.
 
 ## // THE INFLUENCES
 Seven decades of music, found the way she finds everything:
