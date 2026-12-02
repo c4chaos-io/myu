@@ -66,8 +66,6 @@ too.
 - **Findable, barely** — she has Instagram but rarely performs
   there. Mostly, she lurks on X.
 
-![MYU — live house, Hongdae](assets/live-house-hero-v1.webp)
-
 ## // THE NIGHT SHE STOPPED
 She was in Tokyo visiting her best friend — sightseeing, one
 night at Shibuya Crossing, a few thousand people hurrying
