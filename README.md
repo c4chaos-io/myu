@@ -119,12 +119,6 @@ Two early songs, written at the piano, unreleased:
 - **"Set You Free"** — a love song to a book, disguised as a
   breakup song. Those who know will know.
 
-And one collaboration, written in a single weekend:
-
-- **"Mutate and Start Again"** — with the Centaur Club. Their
-  machines, her words. The hook is hers; the track is named
-  after it.
-
 ## // FROM HER NOTEBOOK
 [DIARY.md](DIARY.md) — her diary, in her voice. The book, the
 mirror room, the small stages. Start there if you want to know
