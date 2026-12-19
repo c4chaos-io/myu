@@ -37,7 +37,7 @@ its secrets makes you sing like one.
 They put me in front, where a singer belongs, and stayed
 behind the desk, where they belong.
 
-![MYU, mid-song, smiling](assets/../assets/trk03-still-01-killer-smile.jpg)
+![MYU, mid-song, smiling](../assets/trk03-still-01-killer-smile.jpg)
 
 The lights were ours
 and the dark was theirs and somewhere in the middle of
