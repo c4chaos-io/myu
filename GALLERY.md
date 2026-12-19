@@ -19,6 +19,26 @@ Them behind the desk, where they belong.*
 
 *Close up. The streak, the star clip, the marks.*
 
+## Hapjeong, the same night
+
+![MYU on the street in Hapjeong, soft smile](assets/myu-hapjeong-portrait-nomic-v1.jpg)
+
+*Before the show, or after. The street does not say.*
+
+![MYU, the killer smile, close](assets/myu-killer-smile-nomic-v1.jpg)
+
+*The killer smile, close. No mic. She does not need
+one for this.*
+
+![The debut crowd at club vurt.](assets/myu-hapjeong-debut-crowd-nomic-v1.jpg)
+
+*The room, from the night she stopped being a secret.*
+
+![MYU and the Duo outside club vurt., after the show](assets/myu-duo-outside-vurt-after-show.jpg)
+
+*After the show. Up from the basement, out into the
+wet street, still glowing.*
+
 ---
 
 *More frames as the life accumulates. She is still
