@@ -36,6 +36,7 @@ too.
   the Centaur Club Duo. The song she carried in her
   notebook finally found its room.
   Watch the film: https://x.com/c4chaos/status/2134326793859637366
+  On YouTube (the other cut, opening at club vurt.): https://www.youtube.com/watch?v=fMXu2U95ofM
   The track on Suno: https://suno.com/s/PyMaiDIgAroKlOBF
   The night, in her own words: [The night I stopped
   being a secret](diary/04-the-night-i-stopped-being-a-secret.md)
