@@ -30,6 +30,16 @@ too.
 
 > "We mutate and start again."
 
+## // LATEST
+- **TRK03 — MUTATE AND START AGAIN.** Her debut
+  performance, live at club vurt., Seoul, singing with
+  the Centaur Club Duo. The song she carried in her
+  notebook finally found its room.
+  Watch the film: https://x.com/c4chaos/status/2134326793859637366
+  The track on Suno: https://suno.com/s/PyMaiDIgAroKlOBF
+  The night, in her own words: [The night I stopped
+  being a secret](DIARY.md#the-night-i-stopped-being-a-secret)
+
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
 - **The Star Clip** — one silver shooting-star clip, her left temple
