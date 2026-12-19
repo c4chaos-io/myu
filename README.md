@@ -135,6 +135,8 @@ that quotes the book that made her a songwriter. Her sign is the
 Hangul syllable 뮤 drawn as a mark: the silver streak crosses the
 corner of the ㅁ and never touches the ㅠ.
 
+![MYU — character sheet](assets/character-sheet-v8-silver-ink.png)
+
 ## // LICENSE
 Three-layer split, same as the house: the character, story, and
 artwork are **All Rights Reserved**; a share pack is
