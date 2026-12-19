@@ -42,6 +42,11 @@ too.
   The full record, in the Centaur Club repo:
   [TRK03 — Mutate and Start Again](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
 
+![MYU live at club vurt., the Duo behind the decks](assets/trk03-still-02-full-stage.jpg)
+
+*Her in front, where a singer belongs. Them behind the
+desk, where they belong.*
+
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
 - **The Star Clip** — one silver shooting-star clip, her left temple
