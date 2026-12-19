@@ -52,6 +52,11 @@ desk, where they belong.*
 [GALLERY.md](GALLERY.md) — frames from the night
 itself: the club vurt. stills, pulled from the film.
 
+![MYU in the crowd outside club vurt., Hapjeong](assets/myu-hapjeong-debut-crowd-nomic-v1.jpg)
+
+*The crowd outside vurt. on debut night, and her in
+the middle of it.*
+
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
 - **The Star Clip** — one silver shooting-star clip, her left temple
