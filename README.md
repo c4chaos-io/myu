@@ -38,7 +38,7 @@ too.
   Watch the film: https://x.com/c4chaos/status/2134326793859637366
   The track on Suno: https://suno.com/s/PyMaiDIgAroKlOBF
   The night, in her own words: [The night I stopped
-  being a secret](DIARY.md#the-night-i-stopped-being-a-secret)
+  being a secret](diary/04-the-night-i-stopped-being-a-secret.md)
 
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
