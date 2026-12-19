@@ -35,7 +35,11 @@ which I loved before I understood it. A room that keeps
 its secrets makes you sing like one.
 
 They put me in front, where a singer belongs, and stayed
-behind the desk, where they belong. The lights were ours
+behind the desk, where they belong.
+
+![MYU, mid-song, smiling](../assets/trk03-still-01-killer-smile.jpg)
+
+The lights were ours
 and the dark was theirs and somewhere in the middle of
 the second chorus I stopped being nervous, which has
 never happened to me in the correct order before.
@@ -43,6 +47,8 @@ never happened to me in the correct order before.
 At the end I said thank you so much, Vurt, into the mic,
 and it did not feel like thanking a venue. It felt like
 thanking the version of me who stopped in that crossing.
+
+![MYU close up, singing](../assets/trk03-still-03-closeup.jpg)
 
 The film of that night is out now. It is the only trace
 the room allowed, which makes it the honest one.
