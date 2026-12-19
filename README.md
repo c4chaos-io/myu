@@ -39,6 +39,8 @@ too.
   The track on Suno: https://suno.com/s/PyMaiDIgAroKlOBF
   The night, in her own words: [The night I stopped
   being a secret](diary/04-the-night-i-stopped-being-a-secret.md)
+  The full record, in the Centaur Club repo:
+  [TRK03 — Mutate and Start Again](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
 
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
