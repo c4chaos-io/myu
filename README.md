@@ -48,6 +48,10 @@ too.
 *Her in front, where a singer belongs. Them behind the
 desk, where they belong.*
 
+## // GALLERY
+[GALLERY.md](GALLERY.md) — frames from the night
+itself: the club vurt. stills, pulled from the film.
+
 ## // THE SIGNATURES
 - **The Mutate Streak** — one silver-white forelock, her right side
 - **The Star Clip** — one silver shooting-star clip, her left temple
