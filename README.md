@@ -31,13 +31,10 @@ too.
 > "We mutate and start again."
 
 ## // LATEST
-- **TRK03 — MUTATE AND START AGAIN.** Her debut
+- **[TRK03 — MUTATE AND START AGAIN.](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)** Her debut
   performance, live at club vurt., Seoul, singing with
   the Centaur Club Duo. The song she carried in her
   notebook finally found its room.
-  The launch, the film, and every link that hangs
-  off them, in the Centaur Club repo:
-  [TRK03 — Mutate and Start Again](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
 
 ![MYU live at club vurt., the Duo behind the decks](assets/trk03-still-02-full-stage.jpg)
 
