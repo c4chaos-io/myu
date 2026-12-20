@@ -52,6 +52,14 @@ wet street, still glowing.*
 coffee going cold, and the book that started
 everything within arm's reach.*
 
+## The morning after
+
+![MYU, finger heart, the morning after her debut](assets/myu-ugc-finger-heart-v1.jpg)
+
+*The finger heart, from the morning-after video she
+filmed herself: no lights, no stage, a sore voice and
+a phone on her table. Jeongmal gomawoyo.*
+
 ---
 
 *More frames as the life accumulates. She is still
