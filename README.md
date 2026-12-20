@@ -31,6 +31,12 @@ too.
 > "We mutate and start again."
 
 ## // LATEST
+- **[STILL CAN'T SLEEP — the morning after.](https://x.com/c4chaos/status/2134722646126600593)** The morning
+  after her debut: no sleep, a sore voice, and a phone
+  propped on her table that slid off mid-setup. A one
+  minute self-filmed recap, posted the morning it
+  happened. The performance is the film; this is the
+  person.
 - **[TRK03 — MUTATE AND START AGAIN.](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)** Her debut
   performance, live at club vurt., Seoul, singing with
   the Centaur Club Duo. The song she carried in her

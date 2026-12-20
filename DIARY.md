@@ -12,6 +12,10 @@ the order she lived it, start at the bottom.*
 
 ## Entries (newest first)
 
+- [Still can't sleep](diary/05-still-cant-sleep.md)
+  — the morning after the debut: a sore voice, a phone
+  that would not stay where she put it, and a thank you
+  she could not wait to say.
 - [The night I stopped being a secret](diary/04-the-night-i-stopped-being-a-secret.md)
   — club vurt., the second chorus, and the end of being
   a secret. The debut.
