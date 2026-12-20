@@ -58,7 +58,8 @@ everything within arm's reach.*
 
 *The finger heart, from the morning-after video she
 filmed herself: no lights, no stage, a sore voice and
-a phone on her table. Jeongmal gomawoyo.*
+a phone on her table. Jeongmal gomawoyo.
+[Read the diary entry.](diary/05-still-cant-sleep.md)*
 
 ---
 
