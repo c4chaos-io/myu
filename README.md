@@ -35,12 +35,8 @@ too.
   performance, live at club vurt., Seoul, singing with
   the Centaur Club Duo. The song she carried in her
   notebook finally found its room.
-  Watch the film: https://x.com/c4chaos/status/2134326793859637366
-  On YouTube (the other cut, opening at club vurt.): https://www.youtube.com/watch?v=fMXu2U95ofM
-  The track on Suno: https://suno.com/s/PyMaiDIgAroKlOBF
-  The night, in her own words: [The night I stopped
-  being a secret](diary/04-the-night-i-stopped-being-a-secret.md)
-  The full record, in the Centaur Club repo:
+  The launch, the film, and every link that hangs
+  off them, in the Centaur Club repo:
   [TRK03 — Mutate and Start Again](https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
 
 ![MYU live at club vurt., the Duo behind the decks](assets/trk03-still-02-full-stage.jpg)
