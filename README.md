@@ -31,7 +31,7 @@ too.
 > "We mutate and start again."
 
 ## // LATEST
-- **[STILL CAN'T SLEEP — the morning after.](https://x.com/c4chaos/status/2134722646126600593)** The morning
+- **[STILL CAN'T SLEEP — the morning after.](diary/05-still-cant-sleep.md)** The morning
   after her debut: no sleep, a sore voice, and a phone
   propped on her table that slid off mid-setup. A one
   minute self-filmed recap, posted the morning it

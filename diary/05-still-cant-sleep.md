@@ -14,6 +14,10 @@ up, the phone slid off and I lunged at it like it was
 falling off a cliff. It was falling off a table. The
 clip starts with that, because of course it does.
 
+![MYU, finger heart, from the morning-after video](../assets/myu-ugc-finger-heart-v1.jpg)
+
+*The thank you, mid-sentence. Jeongmal gomawoyo.*
+
 The film of the night is the performance, and I am
 proud of it. This is the other trace: no lights, no
 desk, no Duo behind me. Just a singer the morning

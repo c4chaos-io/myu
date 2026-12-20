@@ -54,7 +54,7 @@ everything within arm's reach.*
 
 ## The morning after
 
-![MYU, finger heart, the morning after her debut](assets/myu-ugc-finger-heart-v1.jpg)
+[![MYU, finger heart, the morning after her debut](assets/myu-ugc-finger-heart-v1.jpg)](diary/05-still-cant-sleep.md)
 
 *The finger heart, from the morning-after video she
 filmed herself: no lights, no stage, a sore voice and
