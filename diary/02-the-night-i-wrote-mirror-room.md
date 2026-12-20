@@ -30,4 +30,4 @@ That is the song.
 
 ← Previous: [Sixteen, the used book store](01-sixteen-the-used-book-store.md) · Next: [We mutate and start again](03-we-mutate-and-start-again.md) →
 
-[All entries](../DIARY.md) · [MYU home](../README.md)
+[All entries](../DIARY.md) · [MYU home](../README.md) · [Gallery](../GALLERY.md)

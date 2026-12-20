@@ -85,3 +85,7 @@ about what a fork is and is not:
 *Adopted by the author, 2026-11-29, mirroring the Yellow Rav3n
 split adopted 2026-10-21 and the Centaur Club split adopted
 2026-11-17. Not legal advice.*
+
+---
+
+← [MYU home](README.md)

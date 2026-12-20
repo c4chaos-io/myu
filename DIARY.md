@@ -27,3 +27,7 @@ the order she lived it, start at the bottom.*
 ---
 
 *More pages when there is more life. She is still writing.*
+
+---
+
+← [MYU home](README.md) · [Gallery](GALLERY.md)

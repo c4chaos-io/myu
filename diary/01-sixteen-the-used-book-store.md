@@ -35,4 +35,4 @@ now. Mine is winning.
 
 Next: [The night I wrote "Mirror Room"](02-the-night-i-wrote-mirror-room.md) →
 
-[All entries](../DIARY.md) · [MYU home](../README.md)
+[All entries](../DIARY.md) · [MYU home](../README.md) · [Gallery](../GALLERY.md)

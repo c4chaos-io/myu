@@ -67,4 +67,4 @@ We mutate and start again. I did. Watch me.
 
 ← Previous: [We mutate and start again](03-we-mutate-and-start-again.md)
 
-[All entries](../DIARY.md) · [MYU home](../README.md)
+[All entries](../DIARY.md) · [MYU home](../README.md) · [Gallery](../GALLERY.md)

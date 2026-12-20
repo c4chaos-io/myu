@@ -44,4 +44,4 @@ wet street, still glowing.*
 *More frames as the life accumulates. She is still
 performing.*
 
-[MYU home](README.md) · [Her diary](DIARY.md)
+← [MYU home](README.md) · [Her diary](DIARY.md)

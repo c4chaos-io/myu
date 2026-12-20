@@ -37,4 +37,4 @@ It can wait. I know how to wait. I am good at starting again.
 
 ← Previous: [The night I wrote "Mirror Room"](02-the-night-i-wrote-mirror-room.md) · Next: [The night I stopped being a secret](04-the-night-i-stopped-being-a-secret.md) →
 
-[All entries](../DIARY.md) · [MYU home](../README.md)
+[All entries](../DIARY.md) · [MYU home](../README.md) · [Gallery](../GALLERY.md)
