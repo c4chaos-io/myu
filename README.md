@@ -139,9 +139,11 @@ corner of the ㅁ and never touches the ㅠ.
 
 ## // LICENSE
 Three-layer split, same as the house: the character, story, and
-artwork are **All Rights Reserved**; a share pack is
-**CC BY-NC 4.0**; any code is **MIT**. Plus the house IP &
-Training Notice. See `LICENSE.md` for the map and the layer
+artwork are **[All Rights Reserved](LICENSE-ARR.md)**; a
+[share pack](SHARE-PACK.md) is **CC BY-NC 4.0**; any code is
+**[MIT](LICENSE-MIT.md)**. Plus the house
+[IP & Training Notice](IP-AND-TRAINING-NOTICE.md).
+See [LICENSE.md](LICENSE.md) for the map and the layer
 files for the terms.
 
 ---
