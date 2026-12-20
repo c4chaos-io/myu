@@ -29,6 +29,8 @@ That part did not change in the filming.
 
 [Watch the morning-after recap](https://x.com/c4chaos/status/2134722646126600593)
 
+[The same morning, as a Short](https://youtube.com/shorts/hayuprSMSFM)
+
 ---
 
 *More pages when there is more life. She is still writing.*
