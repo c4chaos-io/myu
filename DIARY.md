@@ -6,6 +6,8 @@ notebook, where everything of hers starts.*
 *One page per entry, newest first. To read her life in
 the order she lived it, start at the bottom.*
 
+![MYU writing in her notebook at a cafe table, Boomeritis beside her](assets/the-songwriter.jpg)
+
 ---
 
 ## Entries (newest first)
