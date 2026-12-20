@@ -39,6 +39,12 @@ one for this.*
 *After the show. Up from the basement, out into the
 wet street, still glowing.*
 
+![MYU at a cafe table, writing in her notebook, Boomeritis beside her](assets/the-songwriter.jpg)
+
+*The songwriter at work. The notebook open, the
+coffee going cold, and the book that started
+everything within arm's reach.*
+
 ---
 
 *More frames as the life accumulates. She is still
