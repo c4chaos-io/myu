@@ -120,6 +120,11 @@ Two early songs, written at the piano, unreleased:
 mirror room, the small stages. Start there if you want to know
 her instead of knowing about her.
 
+![MYU writing in her notebook at a cafe table, Boomeritis beside her](assets/the-songwriter.jpg)
+
+*Where the hooks are born: paper, a pen running dry,
+and the book within arm's reach.*
+
 ## // THE LOOK
 Two modes, never blended. **Silver Ink** for everyday assets —
 cream paper, ruled lines, ink type, red-pen annotations.
