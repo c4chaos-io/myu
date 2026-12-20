@@ -34,6 +34,11 @@ in, a chalk board for a sign. No photos on the floor,
 which I loved before I understood it. A room that keeps
 its secrets makes you sing like one.
 
+![The facade of club vurt. at night](../assets/vurt-facade-intro-frame-v1.jpg)
+
+*The door itself. The other cut of that night opens
+on this street: [watch it on YouTube](https://www.youtube.com/watch?v=fMXu2U95ofM).*
+
 They put me in front, where a singer belongs, and stayed
 behind the desk, where they belong.
 

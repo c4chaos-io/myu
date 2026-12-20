@@ -6,6 +6,13 @@ the film, the only trace the room allowed.
 
 ## Club vurt., Seoul — TRK03 live
 
+![The facade of club vurt. at night](assets/vurt-facade-intro-frame-v1.jpg)
+
+*The front door, before the basement: a glass
+doorway, a karaoke sign, a chalk board. Everything
+important in my life so far has had an unremarkable
+door.*
+
 ![MYU, the killer smile, mic in hand](assets/trk03-still-01-killer-smile.jpg)
 
 *The killer smile. Mid-song, all hers.*
